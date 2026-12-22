@@ -8,7 +8,7 @@
       
       
       
-        <link rel="canonical" href="https://danieljansenh.github.io/OrangoPlan/Wrk_Features/Design/">
+        <link rel="canonical" href="https://danieljharianto.github.io/OrangoplanDocs/Wrk_Features/Design/">
       
       
         <link rel="prev" href="../Analysis/">
@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/Logo.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -29,7 +29,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
       
 
@@ -50,7 +50,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -340,6 +340,8 @@
       
         
       
+        
+      
     
     
     
@@ -407,6 +409,34 @@
     
   
     Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Home/Sample_Files/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sample Files
   
 
     
@@ -825,13 +855,13 @@
 
     <!-- Road Section -->
     <tr>
-      <td rowspan="8" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
+      <td rowspan="10" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
         <div style="display:flex; flex-direction:column; align-items:center;">
           <img src="../../assets/Design/D_Road_Section.png" alt="Road Section" style="height:25px; margin-bottom:5px;">
           <span>Road Section</span>
         </div>
       </td>
-      <td rowspan="8" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Create road section</td>
+      <td rowspan="10" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Create road section</td>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Hc</td>
       <td style="padding:12px; border:1px solid #ddd;">Headway Count</td>
       <td style="padding:12px; border:1px solid #ddd;">Number of headways per side</td>
@@ -851,17 +881,17 @@
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Pc</td>
       <td style="padding:12px; border:1px solid #ddd;">Ped Count</td>
       <td style="padding:12px; border:1px solid #ddd;">Number of pedestrian paths per side</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">SH</td>
+      <td style="padding:12px; border:1px solid #ddd;">Section Headers</td>
+      <td style="padding:12px; border:1px solid #ddd;">Column names of Section Data, in the same order as <code>Sample_Road_Sections.csv</code>. Connect to CSV Export <em>Headers</em></td>
     </tr>
     <tr>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Pw</td>
       <td style="padding:12px; border:1px solid #ddd;">Ped Width</td>
       <td style="padding:12px; border:1px solid #ddd;">Width of each pedestrian path</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">SD</td>
+      <td style="padding:12px; border:1px solid #ddd;">Section Data</td>
+      <td style="padding:12px; border:1px solid #ddd;">The section as one table row: Type, Headway Count, Headway Width, Ped Count, Ped Width, Curb Width, Island Width, Total ROW. Several sections give one branch per row. Connect to CSV Export <em>Data</em></td>
     </tr>
     <tr>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Cw</td>
@@ -894,6 +924,86 @@
       <td style="border:1px solid #ddd;"></td>
       <td style="border:1px solid #ddd;"></td>
       <td style="border:1px solid #ddd;"></td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">O</td>
+      <td style="padding:12px; border:1px solid #ddd;">Origin</td>
+      <td style="padding:12px; border:1px solid #ddd;">Point where the section is placed (optional, default world origin). Use a list of points to lay out several sections</td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Ty</td>
+      <td style="padding:12px; border:1px solid #ddd;">Type</td>
+      <td style="padding:12px; border:1px solid #ddd;">Name of the road type, written to the first column of Section Data (optional, default <code>ROW</code>). Use the same name as the road's ROW layer, for example <code>ROW_18</code></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+    </tr>
+      <!-- Section to Plan -->
+    <tr>
+      <td rowspan="7" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
+        <div style="display:flex; flex-direction:column; align-items:center;">
+          <img src="../../assets/Design/D_Section_To_Plan.png" alt="Section to Plan" style="height:25px; margin-bottom:5px;">
+          <span>Section to Plan</span>
+        </div>
+      </td>
+      <td rowspan="7" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Draw the road plan (ROW, sidewalk, curb, carriageway, lane and island lines) on road centerlines from a road section table. Junction corners are rounded; lane and island lines stop at junctions</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">C</td>
+      <td style="padding:12px; border:1px solid #ddd;">Roads</td>
+      <td style="padding:12px; border:1px solid #ddd;">Road centerlines, one branch per road type (e.g. Geometry of Reference by Layer on the ROW layers)</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">ROW</td>
+      <td style="padding:12px; border:1px solid #ddd;">ROW</td>
+      <td style="padding:12px; border:1px solid #ddd;">Right-of-way boundary (closed curves, holes are the blocks)</td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Ty</td>
+      <td style="padding:12px; border:1px solid #ddd;">Road Type</td>
+      <td style="padding:12px; border:1px solid #ddd;">Road type per branch or per curve (e.g. Layer Name of Reference by Layer). Must match the Type column, e.g. <code>ROW_18</code></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Cb</td>
+      <td style="padding:12px; border:1px solid #ddd;">Curb</td>
+      <td style="padding:12px; border:1px solid #ddd;">Back of curb / start of the sidewalk (closed curves)</td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">H</td>
+      <td style="padding:12px; border:1px solid #ddd;">Headers</td>
+      <td style="padding:12px; border:1px solid #ddd;">Column names of the section table (CSV Import Headers or Road Section Section Headers). Optional</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Cw</td>
+      <td style="padding:12px; border:1px solid #ddd;">Carriageway</td>
+      <td style="padding:12px; border:1px solid #ddd;">Carriageway edge / curb face (closed curves)</td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">D</td>
+      <td style="padding:12px; border:1px solid #ddd;">Data</td>
+      <td style="padding:12px; border:1px solid #ddd;">Section table, one branch per row (CSV Import Data or Road Section Section Data)</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Pl</td>
+      <td style="padding:12px; border:1px solid #ddd;">Sidewalk Lines</td>
+      <td style="padding:12px; border:1px solid #ddd;">Lines between pedestrian paths when Ped Count is more than 1</td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">R</td>
+      <td style="padding:12px; border:1px solid #ddd;">Corner Radius</td>
+      <td style="padding:12px; border:1px solid #ddd;">Curb corner radius at junctions (default 6). ROW and back-of-curb corners follow with smaller radii. 0 = sharp</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">L</td>
+      <td style="padding:12px; border:1px solid #ddd;">Lane Lines</td>
+      <td style="padding:12px; border:1px solid #ddd;">Lines between lanes, stopped at junctions</td>
+    </tr>
+    <tr>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">I</td>
+      <td style="padding:12px; border:1px solid #ddd;">Island</td>
+      <td style="padding:12px; border:1px solid #ddd;">Center island edges, stopped at junctions</td>
+    </tr>
+    <tr>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">MT</td>
+      <td style="padding:12px; border:1px solid #ddd;">Matched Type</td>
+      <td style="padding:12px; border:1px solid #ddd;">Section type used for every road curve (empty when not found)</td>
     </tr>
   </tbody>
 </table>
@@ -1243,10 +1353,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "toc.integrate", "search.disabled", "search.highlight", "content.code.copy", "content.code.select"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "toc.integrate", "search.highlight", "content.code.copy", "content.code.select"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
