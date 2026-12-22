@@ -55,13 +55,13 @@ Utility Tools support Rhino-object interoperability and workflow management acro
 
     <!-- Reference by Color -->
     <tr>
-      <td rowspan="2" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
+      <td rowspan="3" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
         <div style="display:flex; flex-direction:column; align-items:center;">
           <img src="../../assets/Utility/U_Reference_by_Color.png" alt="Reference by Color" style="height:25px; margin-bottom:5px;">
           <span>Ref Color</span>
         </div>
       </td>
-      <td rowspan="2" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Reference Rhino object by its color</td>
+      <td rowspan="3" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Reference Rhino object by its color</td>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">C</td>
       <td style="padding:12px; border:1px solid #ddd;">Color</td>
       <td style="padding:12px; border:1px solid #ddd;">Target color to match</td>
@@ -76,6 +76,14 @@ Utility Tools support Rhino-object interoperability and workflow management acro
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Idx</td>
       <td style="padding:12px; border:1px solid #ddd;">Color Index</td>
       <td style="padding:12px; border:1px solid #ddd;">Index of matching color</td>
+    </tr>
+    <tr>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Guid</td>
+      <td style="padding:12px; border:1px solid #ddd;">Object IDs</td>
+      <td style="padding:12px; border:1px solid #ddd;">Object IDs, one branch per target color (feed to Edit/Extract Attributes)</td>
     </tr>
   </tbody>
 </table>

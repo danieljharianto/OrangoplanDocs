@@ -139,13 +139,13 @@ Design Tools enable designers to test and compare spatial, environmental, and pe
 
     <!-- Road Section -->
     <tr>
-      <td rowspan="8" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
+      <td rowspan="10" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
         <div style="display:flex; flex-direction:column; align-items:center;">
           <img src="../../assets/Design/D_Road_Section.png" alt="Road Section" style="height:25px; margin-bottom:5px;">
           <span>Road Section</span>
         </div>
       </td>
-      <td rowspan="8" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Create road section</td>
+      <td rowspan="10" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Create road section</td>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Hc</td>
       <td style="padding:12px; border:1px solid #ddd;">Headway Count</td>
       <td style="padding:12px; border:1px solid #ddd;">Number of headways per side</td>
@@ -165,17 +165,17 @@ Design Tools enable designers to test and compare spatial, environmental, and pe
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Pc</td>
       <td style="padding:12px; border:1px solid #ddd;">Ped Count</td>
       <td style="padding:12px; border:1px solid #ddd;">Number of pedestrian paths per side</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">SH</td>
+      <td style="padding:12px; border:1px solid #ddd;">Section Headers</td>
+      <td style="padding:12px; border:1px solid #ddd;">Column names of Section Data, in the same order as <code>Sample_Road_Sections.csv</code>. Connect to CSV Export <em>Headers</em></td>
     </tr>
     <tr>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Pw</td>
       <td style="padding:12px; border:1px solid #ddd;">Ped Width</td>
       <td style="padding:12px; border:1px solid #ddd;">Width of each pedestrian path</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">SD</td>
+      <td style="padding:12px; border:1px solid #ddd;">Section Data</td>
+      <td style="padding:12px; border:1px solid #ddd;">The section as one table row: Type, Headway Count, Headway Width, Ped Count, Ped Width, Curb Width, Island Width, Total ROW. Several sections give one branch per row. Connect to CSV Export <em>Data</em></td>
     </tr>
     <tr>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Cw</td>
@@ -208,6 +208,86 @@ Design Tools enable designers to test and compare spatial, environmental, and pe
       <td style="border:1px solid #ddd;"></td>
       <td style="border:1px solid #ddd;"></td>
       <td style="border:1px solid #ddd;"></td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">O</td>
+      <td style="padding:12px; border:1px solid #ddd;">Origin</td>
+      <td style="padding:12px; border:1px solid #ddd;">Point where the section is placed (optional, default world origin). Use a list of points to lay out several sections</td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Ty</td>
+      <td style="padding:12px; border:1px solid #ddd;">Type</td>
+      <td style="padding:12px; border:1px solid #ddd;">Name of the road type, written to the first column of Section Data (optional, default <code>ROW</code>). Use the same name as the road's ROW layer, for example <code>ROW_18</code></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+    </tr>
+      <!-- Section to Plan -->
+    <tr>
+      <td rowspan="7" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
+        <div style="display:flex; flex-direction:column; align-items:center;">
+          <img src="../../assets/Design/D_Section_To_Plan.png" alt="Section to Plan" style="height:25px; margin-bottom:5px;">
+          <span>Section to Plan</span>
+        </div>
+      </td>
+      <td rowspan="7" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Draw the road plan (ROW, sidewalk, curb, carriageway, lane and island lines) on road centerlines from a road section table. Junction corners are rounded; lane and island lines stop at junctions</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">C</td>
+      <td style="padding:12px; border:1px solid #ddd;">Roads</td>
+      <td style="padding:12px; border:1px solid #ddd;">Road centerlines, one branch per road type (e.g. Geometry of Reference by Layer on the ROW layers)</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">ROW</td>
+      <td style="padding:12px; border:1px solid #ddd;">ROW</td>
+      <td style="padding:12px; border:1px solid #ddd;">Right-of-way boundary (closed curves, holes are the blocks)</td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Ty</td>
+      <td style="padding:12px; border:1px solid #ddd;">Road Type</td>
+      <td style="padding:12px; border:1px solid #ddd;">Road type per branch or per curve (e.g. Layer Name of Reference by Layer). Must match the Type column, e.g. <code>ROW_18</code></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Cb</td>
+      <td style="padding:12px; border:1px solid #ddd;">Curb</td>
+      <td style="padding:12px; border:1px solid #ddd;">Back of curb / start of the sidewalk (closed curves)</td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">H</td>
+      <td style="padding:12px; border:1px solid #ddd;">Headers</td>
+      <td style="padding:12px; border:1px solid #ddd;">Column names of the section table (CSV Import Headers or Road Section Section Headers). Optional</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Cw</td>
+      <td style="padding:12px; border:1px solid #ddd;">Carriageway</td>
+      <td style="padding:12px; border:1px solid #ddd;">Carriageway edge / curb face (closed curves)</td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">D</td>
+      <td style="padding:12px; border:1px solid #ddd;">Data</td>
+      <td style="padding:12px; border:1px solid #ddd;">Section table, one branch per row (CSV Import Data or Road Section Section Data)</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Pl</td>
+      <td style="padding:12px; border:1px solid #ddd;">Sidewalk Lines</td>
+      <td style="padding:12px; border:1px solid #ddd;">Lines between pedestrian paths when Ped Count is more than 1</td>
+    </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">R</td>
+      <td style="padding:12px; border:1px solid #ddd;">Corner Radius</td>
+      <td style="padding:12px; border:1px solid #ddd;">Curb corner radius at junctions (default 6). ROW and back-of-curb corners follow with smaller radii. 0 = sharp</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">L</td>
+      <td style="padding:12px; border:1px solid #ddd;">Lane Lines</td>
+      <td style="padding:12px; border:1px solid #ddd;">Lines between lanes, stopped at junctions</td>
+    </tr>
+    <tr>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">I</td>
+      <td style="padding:12px; border:1px solid #ddd;">Island</td>
+      <td style="padding:12px; border:1px solid #ddd;">Center island edges, stopped at junctions</td>
+    </tr>
+    <tr>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">MT</td>
+      <td style="padding:12px; border:1px solid #ddd;">Matched Type</td>
+      <td style="padding:12px; border:1px solid #ddd;">Section type used for every road curve (empty when not found)</td>
     </tr>
   </tbody>
 </table>

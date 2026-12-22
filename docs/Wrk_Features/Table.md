@@ -43,7 +43,7 @@ Table Tools handle tabular and geospatial file data within the modeling environm
     <tr>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Data</td>
       <td style="padding:12px; border:1px solid #ddd;">Data Tree</td>
-      <td style="padding:12px; border:1px solid #ddd;">CSV data organized as a tree (columns as branches)</td>
+      <td style="padding:12px; border:1px solid #ddd;">CSV data organized as a tree: one branch per row, header row at {0}</td>
     </tr>
 
     <!-- CSV Export -->
@@ -84,7 +84,7 @@ Table Tools handle tabular and geospatial file data within the modeling environm
       <td rowspan="2" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Import XLS File</td>
       <td rowspan="2" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">File</td>
       <td rowspan="2" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">File Path</td>
-      <td rowspan="2" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Path to the CSV file</td>
+      <td rowspan="2" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Path to the Excel file (.xlsx / .xls)</td>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Head</td>
       <td style="padding:12px; border:1px solid #ddd;">Headers</td>
       <td style="padding:12px; border:1px solid #ddd;">Headers as a list</td>
@@ -92,7 +92,7 @@ Table Tools handle tabular and geospatial file data within the modeling environm
     <tr>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Data</td>
       <td style="padding:12px; border:1px solid #ddd;">Data Tree</td>
-      <td style="padding:12px; border:1px solid #ddd;">CSV data organized as a tree (columns as branches)</td>
+      <td style="padding:12px; border:1px solid #ddd;">Excel data organized as a tree: one branch per row, header row at {0}</td>
     </tr>
 
     <!-- XLS Export -->
@@ -106,7 +106,7 @@ Table Tools handle tabular and geospatial file data within the modeling environm
       <td rowspan="3" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Export as XLS File</td>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Head</td>
       <td style="padding:12px; border:1px solid #ddd;">Headers</td>
-      <td style="padding:12px; border:1px solid #ddd;">Column headers for CSV</td>
+      <td style="padding:12px; border:1px solid #ddd;">Column headers for the Excel file</td>
       <td rowspan="3" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">Stat</td>
       <td rowspan="3" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Status</td>
       <td rowspan="3" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Export status message</td>
@@ -325,7 +325,7 @@ Table Tools handle tabular and geospatial file data within the modeling environm
     <tr>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Data</td>
       <td style="padding:12px; border:1px solid #ddd;">Data Tree</td>
-      <td style="padding:12px; border:1px solid #ddd;">CSV data organized as a tree (columns as branches)</td>
+      <td style="padding:12px; border:1px solid #ddd;">CSV data organized as a tree: one branch per row, header row at {0}</td>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Ud</td>
       <td style="padding:12px; border:1px solid #ddd;">Updated Data Tree</td>
       <td style="padding:12px; border:1px solid #ddd;">Updated CSV data as a tree</td>

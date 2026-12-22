@@ -1,5 +1,5 @@
 site_name: orangoplan 
-site_url: https://danieljansenh.github.io/OrangoPlan/
+site_url: https://danieljharianto.github.io/OrangoplanDocs/
 copyright: Copyright © 2026 Daniel Harianto
 
 
@@ -45,7 +45,6 @@ theme:
     - navigation.tabs.sticky
     - navigation.indexes
     - toc.integrate
-    - search.disabled
     - search.highlight
     - content.code.copy
     - content.code.select
@@ -66,13 +65,14 @@ theme:
 #       icon: material/brightness-4
 #       name: Switch to light mode  
 
-# plugins:
-#   - search
+plugins:
+  - search
 
 nav:
   - Home:
     - index.md
     - Getting Started: Home/Getting_Started.md
+    - Sample Files: Home/Sample_Files.md
     - References: Home/References.md
   - Analysis: Wrk_Features/Analysis.md
   - Design: Wrk_Features/Design.md
