@@ -340,8 +340,6 @@
       
         
       
-        
-      
     
     
     
@@ -409,34 +407,6 @@
     
   
     Getting Started
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../Home/Sample_Files/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Sample Files
   
 
     
@@ -889,7 +859,7 @@
 </table>
 
 <h3 id="accessibility-reach-analysis">Accessibility (Reach) Analysis</h3>
-<p>The Reach family measures how much a location can access along the street network, following the Urban Network Analysis approach (Sevtsuk &amp; Mekonnen, 2012). Origins and destinations do not need to sit on the network: each point is projected onto the nearest curve, and the curve is split there so network distances stay accurate.</p>
+<p>The Reach family measures how much a location can access along the street network, following the Urban Network Analysis approach (Sevtsuk &amp; Mekonnen, 2012). Origins and destinations do not need to sit on the network: each point is projected onto the nearest curve, and the curve is split there so network distances stay accurate. Points farther from the network than <strong>Max Snap Distance</strong> are left out. A destination counts when its network distance is at most the Distance Limit.</p>
 <div class="admonition tip">
 <p class="admonition-title">Network quality</p>
 <p>Reach results are only as good as the network. Curves that merely <em>look</em> connected but have small gaps split the graph and silently return 0. Join or extend your network curves first, then raise <strong>Snap Tolerance</strong> if you still see zeros.</p>
@@ -914,13 +884,13 @@
   <tbody>
     <!-- Reach Count -->
     <tr>
-      <td rowspan="5" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
+      <td rowspan="6" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
         <div style="display:flex; flex-direction:column; align-items:center;">
           <img src="../../assets/Analysis/A_Reach_Count.png" alt="Reach Count" style="height:25px; margin-bottom:5px;">
           <span>Reach Count</span>
         </div>
       </td>
-      <td rowspan="5" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Counts how many destinations are reachable from each origin within a network distance limit</td>
+      <td rowspan="6" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Counts how many destinations are reachable from each origin within a network distance limit</td>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">O</td>
       <td style="padding:12px; border:1px solid #ddd;">Origins</td>
       <td style="padding:12px; border:1px solid #ddd;">Origin points to analyze</td>
@@ -960,15 +930,23 @@
       <td style="border:1px solid #ddd;"></td>
       <td style="border:1px solid #ddd;"></td>
     </tr>
+    <tr>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">S</td>
+      <td style="padding:12px; border:1px solid #ddd;">Max Snap Distance</td>
+      <td style="padding:12px; border:1px solid #ddd;">Optional. Max straight-line distance from a point to the network; farther origins/destinations are left out with a warning (left-out origins give an empty item). 0 = snap every point (default 250)</td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+      <td style="border:1px solid #ddd;"></td>
+    </tr>
     <!-- Reach Weight Sum -->
     <tr>
-      <td rowspan="6" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
+      <td rowspan="7" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
         <div style="display:flex; flex-direction:column; align-items:center;">
           <img src="../../assets/Analysis/A_Reach_Weight_Sum.png" alt="Reach Weight Sum" style="height:25px; margin-bottom:5px;">
           <span>Reach Weight Sum</span>
         </div>
       </td>
-      <td rowspan="6" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Sums the weights of destinations reachable from each origin within a network distance limit</td>
+      <td rowspan="7" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Sums the weights of destinations reachable from each origin within a network distance limit</td>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">O</td>
       <td style="padding:12px; border:1px solid #ddd;">Origins</td>
       <td style="padding:12px; border:1px solid #ddd;">Origin points to analyze</td>
@@ -1016,82 +994,10 @@
       <td style="border:1px solid #ddd;"></td>
       <td style="border:1px solid #ddd;"></td>
     </tr>
-    <!-- Reach IDWM -->
     <tr>
-      <td rowspan="9" style="text-align:center; padding:12px; border:1px solid #ddd; vertical-align:middle;">
-        <div style="display:flex; flex-direction:column; align-items:center;">
-          <img src="../../assets/Analysis/A_Reach_IDWM.png" alt="Reach IDWM" style="height:25px; margin-bottom:5px;">
-          <span>Reach IDWM</span>
-        </div>
-      </td>
-      <td rowspan="9" style="padding:12px; border:1px solid #ddd; vertical-align:middle;">Reach with inverse-distance weighting and marginal-utility decay: each reachable destination contributes W &middot; (1 &minus; d/R) &middot; e<sup>&minus;A&middot;d/R</sup> &middot; M<sup>n</sup>, where n is its distance rank</td>
-      <td style="text-align:center; padding:12px; border:1px solid #ddd;">O</td>
-      <td style="padding:12px; border:1px solid #ddd;">Origins</td>
-      <td style="padding:12px; border:1px solid #ddd;">Origin points to analyze</td>
-      <td style="text-align:center; padding:12px; border:1px solid #ddd;">Ridwm</td>
-      <td style="padding:12px; border:1px solid #ddd;">Reach IDWM</td>
-      <td style="padding:12px; border:1px solid #ddd;">Weighted, distance-decayed reach value per origin</td>
-    </tr>
-    <tr>
-      <td style="text-align:center; padding:12px; border:1px solid #ddd;">D</td>
-      <td style="padding:12px; border:1px solid #ddd;">Destinations</td>
-      <td style="padding:12px; border:1px solid #ddd;">Destination points to reach</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-    </tr>
-    <tr>
-      <td style="text-align:center; padding:12px; border:1px solid #ddd;">W</td>
-      <td style="padding:12px; border:1px solid #ddd;">Destination Weights</td>
-      <td style="padding:12px; border:1px solid #ddd;">Weight per destination, parallel to Destinations</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-    </tr>
-    <tr>
-      <td style="text-align:center; padding:12px; border:1px solid #ddd;">C</td>
-      <td style="padding:12px; border:1px solid #ddd;">Network Curves</td>
-      <td style="padding:12px; border:1px solid #ddd;">Network curves to analyze</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-    </tr>
-    <tr>
-      <td style="text-align:center; padding:12px; border:1px solid #ddd;">R</td>
-      <td style="padding:12px; border:1px solid #ddd;">Distance Limit</td>
-      <td style="padding:12px; border:1px solid #ddd;">Maximum network distance to search</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-    </tr>
-    <tr>
-      <td style="text-align:center; padding:12px; border:1px solid #ddd;">A</td>
-      <td style="padding:12px; border:1px solid #ddd;">Alpha</td>
-      <td style="padding:12px; border:1px solid #ddd;">Optional. Exponential distance-decay factor; 0 = linear decay only (default 0)</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-    </tr>
-    <tr>
-      <td style="text-align:center; padding:12px; border:1px solid #ddd;">M</td>
-      <td style="padding:12px; border:1px solid #ddd;">Mu</td>
-      <td style="padding:12px; border:1px solid #ddd;">Optional. Marginal utility multiplier per rank; 1 = ignore marginal utility (default 1)</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-    </tr>
-    <tr>
-      <td style="text-align:center; padding:12px; border:1px solid #ddd;">N</td>
-      <td style="padding:12px; border:1px solid #ddd;">Loop Limit</td>
-      <td style="padding:12px; border:1px solid #ddd;">Optional. Maximum number of destinations to include, nearest first</td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-      <td style="border:1px solid #ddd;"></td>
-    </tr>
-    <tr>
-      <td style="text-align:center; padding:12px; border:1px solid #ddd;">T</td>
-      <td style="padding:12px; border:1px solid #ddd;">Snap Tolerance</td>
-      <td style="padding:12px; border:1px solid #ddd;">Optional. Max gap between curve endpoints treated as one node; -1 = document tolerance</td>
+      <td style="text-align:center; padding:12px; border:1px solid #ddd;">S</td>
+      <td style="padding:12px; border:1px solid #ddd;">Max Snap Distance</td>
+      <td style="padding:12px; border:1px solid #ddd;">Optional. Max straight-line distance from a point to the network; farther origins/destinations are left out with a warning (left-out origins give an empty item). 0 = snap every point (default 250)</td>
       <td style="border:1px solid #ddd;"></td>
       <td style="border:1px solid #ddd;"></td>
       <td style="border:1px solid #ddd;"></td>
