@@ -167,7 +167,7 @@ Design Tools enable designers to test and compare spatial, environmental, and pe
       <td style="padding:12px; border:1px solid #ddd;">Number of pedestrian paths per side</td>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">SH</td>
       <td style="padding:12px; border:1px solid #ddd;">Section Headers</td>
-      <td style="padding:12px; border:1px solid #ddd;">Column names of Section Data, in the same order as <code>Sample_Road_Sections.csv</code>. Connect to CSV Export <em>Headers</em></td>
+      <td style="padding:12px; border:1px solid #ddd;">Column names of Section Data, in the same order as Section Data. Connect to CSV Export <em>Headers</em></td>
     </tr>
     <tr>
       <td style="text-align:center; padding:12px; border:1px solid #ddd;">Pw</td>

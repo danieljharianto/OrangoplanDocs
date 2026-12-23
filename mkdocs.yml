@@ -72,7 +72,6 @@ nav:
   - Home:
     - index.md
     - Getting Started: Home/Getting_Started.md
-    - Sample Files: Home/Sample_Files.md
     - References: Home/References.md
   - Analysis: Wrk_Features/Analysis.md
   - Design: Wrk_Features/Design.md

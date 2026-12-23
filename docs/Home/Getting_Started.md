@@ -3,7 +3,6 @@ OrangoPlan is available through Rhino's Package Manager. In Rhino, run the `_Pac
 
 ![Orangoplan](../assets/Sc_Package.png "Package") 
 
-Once installed, download the [Sample Files](Sample_Files.md) to try every component on a ready-made district model.
 
 ##System Requirements
 
