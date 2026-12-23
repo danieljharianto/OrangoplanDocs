@@ -8,7 +8,7 @@ OrangoPlan is available through Rhino's Package Manager and on [Food4Rhino](http
 2. Search for **orangoplan** and click **Install**.
 3. Restart Rhino.
 
-After the restart, the **OPlan** tab appears in Grasshopper.
+After the restart, the **OPlan** tab appears in Grasshopper. To try it out, download the [Tutorial Files](../Help/Tutorial_Files.md).
 
 ![Package Manager](../assets/Sc_Package.png "Package Manager")
 

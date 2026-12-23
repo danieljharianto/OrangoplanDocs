@@ -128,6 +128,7 @@ nav:
       - Pivot by Header: Table/Pivot_by_Header.md
       - Interval Classifier: Table/Interval_Classifier.md
   - Help:
+    - Tutorial Files: Help/Tutorial_Files.md
     - References: Home/References.md
     - About: Authorship.md
 

@@ -12,22 +12,22 @@ hide:
 
 OrangoPlan is a parametric urban analysis and design toolkit for Rhino–Grasshopper that enables real-time evaluation of spatial, network, and urban performance within iterative design workflows.
 
-[Install](Getting_Started/Installation.md){ .md-button .md-button--primary } [Components](Analyse/index.md){ .md-button }
+[Install](Getting_Started/Installation.md){ .md-button .md-button--primary } [Tutorial Files](Help/Tutorial_Files.md){ .md-button } [Components](Analyse/index.md){ .md-button }
 
 </div>
 
 <div class="op-video">
   <video autoplay loop muted playsinline>
-    <source src="assets/Sample.mp4" type="video/mp4">
+    <source src="assets/home/hero.mp4" type="video/mp4">
   </video>
 </div>
 
 ## What a Definition Looks Like
 
-The clips below come from the tutorial model. Each one is a single Grasshopper definition running on the same Rhino file.
+The clips below come from the tutorial model. Each one is a single Grasshopper definition running on the same Rhino file; all of them can be downloaded from [Tutorial Files](Help/Tutorial_Files.md).
 
 <div class="op-feature" markdown>
-<div class="op-feature-media"><video autoplay loop muted playsinline><source src="assets/home/roads.mp4" type="video/mp4"></video></div>
+<div class="op-feature-media"><video autoplay loop muted playsinline><source src="assets/home/road_plan.mp4" type="video/mp4"></video></div>
 <div class="op-feature-text" markdown>
 
 #### Roads from a table
@@ -38,7 +38,7 @@ The widths of every road type (lanes, curbs, sidewalks, island) are kept in a CS
 </div>
 
 <div class="op-feature op-feature--flip" markdown>
-<div class="op-feature-media"><video autoplay loop muted playsinline><source src="assets/home/massing.mp4" type="video/mp4"></video></div>
+<div class="op-feature-media"><video autoplay loop muted playsinline><source src="assets/home/plots.mp4" type="video/mp4"></video></div>
 <div class="op-feature-text" markdown>
 
 #### Plots and massing
@@ -49,7 +49,7 @@ Road outlines are offset from the centrelines, the site is cut into plots, and e
 </div>
 
 <div class="op-feature" markdown>
-<div class="op-feature-media"><video autoplay loop muted playsinline><source src="assets/home/analysis.mp4" type="video/mp4"></video></div>
+<div class="op-feature-media"><video autoplay loop muted playsinline><source src="assets/home/network.mp4" type="video/mp4"></video></div>
 <div class="op-feature-text" markdown>
 
 #### Network analysis

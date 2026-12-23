@@ -526,3 +526,5 @@ video[src*="Sample.mp4"] {
 .md-typeset .op-feature-text h4 { margin-top: 0; font-size: 1.15em; color: var(--md-default-fg-color--hl); }
 .op-feature { margin: 2.2rem 0; }
 .md-typeset .op-feature-text h4 { font-weight: 600 !important; }
+
+.md-typeset video.op-sample-video { width: 100%; border-radius: 6px; box-shadow: 0 2px 10px rgba(0,0,0,.18); margin: 0.4rem 0 0.6rem; }
