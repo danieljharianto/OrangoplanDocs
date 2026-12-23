@@ -2,38 +2,178 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://danieljharianto.github.io/OrangoplanDocs/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://danieljharianto.github.io/OrangoplanDocs/Authorship/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
-         <loc>https://danieljharianto.github.io/OrangoplanDocs/Home/Getting_Started/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Analyse/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Analyse/Centroid/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Analyse/Convex_Hull/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Analyse/Network_Curves/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Analyse/Reach_Count/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Analyse/Reach_Weight_Sum/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Analyse/Service_Catchment/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Analyse/Shortest_Path/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Calculate_Parcel/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Extract_Parcel/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Extrude_Building/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Foreground_Bar/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Recursive_Split/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Road_Chamfer/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Road_Fillet/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Road_Offset/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Road_Section/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Section_to_Plan/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Design/Viewport_Pie/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Getting_Started/Installation/</loc>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://danieljharianto.github.io/OrangoplanDocs/Home/References/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
-         <loc>https://danieljharianto.github.io/OrangoplanDocs/Home/Sample_Files/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/</loc>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
-         <loc>https://danieljharianto.github.io/OrangoplanDocs/Wrk_Features/Analysis/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/CSV_Export/</loc>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
-         <loc>https://danieljharianto.github.io/OrangoplanDocs/Wrk_Features/Design/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/CSV_Import/</loc>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
-         <loc>https://danieljharianto.github.io/OrangoplanDocs/Wrk_Features/Table/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/Column_Add/</loc>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
-         <loc>https://danieljharianto.github.io/OrangoplanDocs/Wrk_Features/Utility/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/Column_Remove/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/GeoJSON_Export/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/GeoJSON_Import/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/Interval_Classifier/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/Pivot_by_Header/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/Table_Preview/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/XLS_Export/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Table/XLS_Import/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Utility/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Utility/Bake_with_Attributes/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Utility/Edit_Object_Attributes/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Utility/Extract_Object_Attributes/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Utility/Match_List_Geometry/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Utility/Match_List_Text/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Utility/Reference_by_Color/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://danieljharianto.github.io/OrangoplanDocs/Utility/Reference_by_Layer/</loc>
+         <lastmod>2026-12-23</lastmod>
     </url>
 </urlset>

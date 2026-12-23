@@ -43,8 +43,8 @@ theme:
   features:
     - navigation.tabs
     - navigation.tabs.sticky
-    - navigation.indexes
-    - toc.integrate
+    - navigation.sections
+    - navigation.footer
     - search.highlight
     - content.code.copy
     - content.code.select
@@ -69,15 +69,67 @@ plugins:
   - search
 
 nav:
-  - Home:
-    - index.md
-    - Getting Started: Home/Getting_Started.md
+  - Getting Started:
+    - Introduction: index.md
+    - Installation: Getting_Started/Installation.md
+  - Analyse:
+    - Overview: Analyse/index.md
+    - Network Setup: Analyse/Network_Curves.md
+    - Geometry:
+      - Centroid: Analyse/Centroid.md
+      - Convex Hull: Analyse/Convex_Hull.md
+    - Network:
+      - Shortest Path: Analyse/Shortest_Path.md
+      - Service Catchment: Analyse/Service_Catchment.md
+      - Reach Count: Analyse/Reach_Count.md
+      - Reach Weight Sum: Analyse/Reach_Weight_Sum.md
+  - Design:
+    - Overview: Design/index.md
+    - Roads:
+      - Road Offset: Design/Road_Offset.md
+      - Road Chamfer: Design/Road_Chamfer.md
+      - Road Fillet: Design/Road_Fillet.md
+      - Road Section: Design/Road_Section.md
+      - Section to Plan: Design/Section_to_Plan.md
+    - Plots:
+      - Extract Parcel: Design/Extract_Parcel.md
+      - Recursive Split: Design/Recursive_Split.md
+    - Buildings:
+      - Extrude Building: Design/Extrude_Building.md
+      - Calculate Parcel: Design/Calculate_Parcel.md
+    - Charts:
+      - Foreground Bar: Design/Foreground_Bar.md
+      - Viewport Pie: Design/Viewport_Pie.md
+  - Utility:
+    - Overview: Utility/index.md
+    - Rhino Objects:
+      - Reference by Layer: Utility/Reference_by_Layer.md
+      - Reference by Color: Utility/Reference_by_Color.md
+      - Bake with Attributes: Utility/Bake_with_Attributes.md
+    - Attributes:
+      - Extract Object Attributes: Utility/Extract_Object_Attributes.md
+      - Edit Object Attributes: Utility/Edit_Object_Attributes.md
+    - Lists:
+      - Match List Text: Utility/Match_List_Text.md
+      - Match List Geometry: Utility/Match_List_Geometry.md
+  - Table:
+    - Overview: Table/index.md
+    - Files:
+      - CSV Import: Table/CSV_Import.md
+      - CSV Export: Table/CSV_Export.md
+      - XLS Import: Table/XLS_Import.md
+      - XLS Export: Table/XLS_Export.md
+      - GeoJSON Import: Table/GeoJSON_Import.md
+      - GeoJSON Export: Table/GeoJSON_Export.md
+    - Editing:
+      - Table Preview: Table/Table_Preview.md
+      - Column Add: Table/Column_Add.md
+      - Column Remove: Table/Column_Remove.md
+      - Pivot by Header: Table/Pivot_by_Header.md
+      - Interval Classifier: Table/Interval_Classifier.md
+  - Help:
     - References: Home/References.md
-  - Analysis: Wrk_Features/Analysis.md
-  - Design: Wrk_Features/Design.md
-  - Utility: Wrk_Features/Utility.md
-  - Table: Wrk_Features/Table.md
-  - About: Authorship.md
+    - About: Authorship.md
 
 extra:
   social:
