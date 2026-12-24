@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../../stylesheets/extra.css">
+      <link rel="stylesheet" href="../../stylesheets/extra.css?v=6">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -450,9 +450,27 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#install" class="md-nav__link">
+  <a href="#rhino-8" class="md-nav__link">
     <span class="md-ellipsis">
-      Install
+      Rhino 8
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rhino-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      Rhino 7
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#after-installing" class="md-nav__link">
+    <span class="md-ellipsis">
+      After Installing
     </span>
   </a>
   
@@ -2310,9 +2328,27 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#install" class="md-nav__link">
+  <a href="#rhino-8" class="md-nav__link">
     <span class="md-ellipsis">
-      Install
+      Rhino 8
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rhino-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      Rhino 7
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#after-installing" class="md-nav__link">
+    <span class="md-ellipsis">
+      After Installing
     </span>
   </a>
   
@@ -2344,19 +2380,29 @@
 
 
 <h1 id="installation">Installation</h1>
-<p>OrangoPlan is available through Rhino's Package Manager and on <a href="https://www.food4rhino.com/en/app/orangoplan">Food4Rhino</a>.</p>
-<h2 id="install">Install</h2>
+<p>OrangoPlan runs on Rhino 7 and Rhino 8 for Windows. The way to install it depends on your Rhino version.</p>
+<h2 id="rhino-8">Rhino 8</h2>
 <ol>
 <li>In Rhino, run the <code>_PackageManager</code> command.</li>
 <li>Search for <strong>orangoplan</strong> and click <strong>Install</strong>.</li>
 <li>Restart Rhino.</li>
 </ol>
-<p>After the restart, the <strong>OPlan</strong> tab appears in Grasshopper. To try it out, download the <a href="../../Help/Tutorial_Files/">Tutorial Files</a>.</p>
 <p><img alt="Package Manager" src="../../assets/Sc_Package.png" title="Package Manager" /></p>
+<h2 id="rhino-7">Rhino 7</h2>
+<p>For Rhino 7, download OrangoPlan from Food4Rhino.</p>
+<ol>
+<li>Open the <a href="https://www.food4rhino.com/en/app/orangoplan">OrangoPlan page on Food4Rhino</a> and download the zip for Rhino 7.</li>
+<li>Right-click the zip, choose <strong>Properties</strong>, tick <strong>Unblock</strong> if it is shown, and click <strong>OK</strong>.</li>
+<li>In Grasshopper, open <strong>File &gt; Special Folders &gt; Components Folder</strong>.</li>
+<li>Unzip the file into that folder. Keep all files together; the <code>.gha</code> needs the <code>.dll</code> files next to it.</li>
+<li>Restart Rhino.</li>
+</ol>
+<h2 id="after-installing">After Installing</h2>
+<p>The <strong>OPlan</strong> tab appears in Grasshopper. To try it out, download the <a href="../../Help/Tutorial_Files/">Tutorial Files</a>. The tutorial model is a Rhino 8 file, so Rhino 7 cannot open it.</p>
 <h2 id="system-requirements">System Requirements</h2>
 <ul>
-<li>Windows 10 / 11 or macOS</li>
-<li>Rhino 7 or later, with Grasshopper (included with Rhino)</li>
+<li>Windows 10 / 11</li>
+<li>Rhino 7 or Rhino 8, with Grasshopper (included with Rhino)</li>
 <li>At least 8 GB RAM; 16 GB is recommended for large models</li>
 </ul>
 <p>A spreadsheet editor and GIS software are useful for preparing CSV and GeoJSON data, but are not required.</p>

@@ -1,4 +1,8 @@
-# Analyse
+---
+title: Analyse
+---
+
+# ![](../assets/Section/Analyse.png){ .op-title-icon }Analyse
 
 The Analyse components measure the plan you are drawing. They work directly on Rhino curves and points, so the numbers update while you change the design.
 

@@ -1,4 +1,8 @@
-# Table
+---
+title: Table
+---
+
+# ![](../assets/Section/Table.png){ .op-title-icon }Table
 
 The Table components read, edit and write tables: CSV and Excel files for numbers and text, and GeoJSON files for GIS data with geometry.
 

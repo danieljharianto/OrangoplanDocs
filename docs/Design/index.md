@@ -1,4 +1,8 @@
-# Design
+---
+title: Design
+---
+
+# ![](../assets/Section/Design.png){ .op-title-icon }Design
 
 The Design components build the plan: streets, plots and buildings. Most of them work as a chain, from road centrelines to a massing you can measure.
 

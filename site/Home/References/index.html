@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../../stylesheets/extra.css">
+      <link rel="stylesheet" href="../../stylesheets/extra.css?v=6">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -2186,6 +2186,19 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    References
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -2197,6 +2210,52 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#methods-used-in-orangoplan" class="md-nav__link">
+    <span class="md-ellipsis">
+      Methods Used in OrangoPlan
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      Further Reading
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-in-the-tutorial-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data in the Tutorial Model
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -2253,6 +2312,41 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#methods-used-in-orangoplan" class="md-nav__link">
+    <span class="md-ellipsis">
+      Methods Used in OrangoPlan
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      Further Reading
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-in-the-tutorial-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data in the Tutorial Model
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -2268,14 +2362,76 @@
 
 
 <h1 id="references">References</h1>
+<h2 id="methods-used-in-orangoplan">Methods Used in OrangoPlan</h2>
+<p>These works describe the methods the components are built on.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Method</th>
+<th>Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../Analyse/Reach_Count/">Reach Count</a>, <a href="../../Analyse/Reach_Weight_Sum/">Reach Weight Sum</a></td>
+<td>Reach measure on a street network</td>
+<td>Sevtsuk &amp; Mekonnen (2012); Sevtsuk &amp; Kalvo (2026)</td>
+</tr>
+<tr>
+<td><a href="../../Analyse/Shortest_Path/">Shortest Path</a>, Reach Count, Reach Weight Sum</td>
+<td>Shortest path algorithm</td>
+<td>Dijkstra (1959)</td>
+</tr>
+<tr>
+<td><a href="../../Analyse/Convex_Hull/">Convex Hull</a></td>
+<td>Monotone chain algorithm</td>
+<td>Andrew (1979)</td>
+</tr>
+<tr>
+<td><a href="../../Table/GeoJSON_Import/">GeoJSON Import</a>, <a href="../../Table/GeoJSON_Export/">GeoJSON Export</a></td>
+<td>GeoJSON file format</td>
+<td>Butler et al. (2016)</td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li>Sevtsuk, A., &amp; Mekonnen, M. (2012). Urban Network Analysis Toolbox. International Journal of Geomatics and Spatial Analysis, 22(2), 287–305.</li>
-<li>Sevtsuk, A., &amp; Kalvo, R. (2026). urban_network_analysis: the UNA Python package [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23120398</li>
-<li>Sevtsuk, A. (2014). Networks of the built environment. In D. Ofenhuber &amp; C. Ratti (Eds.), Decoding the City: Urbanism in the Age of Big Data (p. 192). Birkhäuser.</li>
-<li>Haggett, P., &amp; Chorley, J. C. (1969) Network Analysis in Geography. London: Butler &amp; Tanner Ltd.</li>
-<li>Freeman, Linton (1977) A set of measures of centrality based on betweenness, Sociometry.</li>
-<li>Sevtsuk, A (2010) Path and Place: A Study of Urban Geometry and Retail Activity in Cambridge and Somerville, MA.</li>
-<li>Dijkstra, E W (1959) A note on two problems in connexion with graphs.</li>
+<li>Andrew, A. M. (1979). Another efficient algorithm for convex hulls in two dimensions. <em>Information Processing Letters</em>, 9(5), 216–219. <a href="https://doi.org/10.1016/0020-0190(79)90072-3">https://doi.org/10.1016/0020-0190(79)90072-3</a></li>
+<li>Butler, H., Daly, M., Doyle, A., Gillies, S., Hagen, S., &amp; Schaub, T. (2016). <em>The GeoJSON Format</em> (RFC 7946). RFC Editor. <a href="https://doi.org/10.17487/RFC7946">https://doi.org/10.17487/RFC7946</a></li>
+<li>Dijkstra, E. W. (1959). A note on two problems in connexion with graphs. <em>Numerische Mathematik</em>, 1(1), 269–271. <a href="https://doi.org/10.1007/BF01386390">https://doi.org/10.1007/BF01386390</a></li>
+<li>Sevtsuk, A., &amp; Kalvo, R. (2026). <em>urban_network_analysis: the UNA Python package</em> (Version 2.12.0) [Computer software]. Zenodo. <a href="https://doi.org/10.5281/zenodo.23120398">https://doi.org/10.5281/zenodo.23120398</a></li>
+<li>Sevtsuk, A., &amp; Mekonnen, M. (2012). Urban network analysis: A new toolbox for ArcGIS. <em>Revue internationale de géomatique</em>, 22(2), 287–305. <a href="https://doi.org/10.3166/rig.22.287-305">https://doi.org/10.3166/rig.22.287-305</a></li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<p>Background on the topics OrangoPlan deals with. The components do not implement these works directly.</p>
+<p><strong>Accessibility and street networks</strong> (Reach Count, Reach Weight Sum, Service Catchment)</p>
+<ul>
+<li>Geurs, K. T., &amp; van Wee, B. (2004). Accessibility evaluation of land-use and transport strategies: Review and research directions. <em>Journal of Transport Geography</em>, 12(2), 127–140. <a href="https://doi.org/10.1016/j.jtrangeo.2003.10.005">https://doi.org/10.1016/j.jtrangeo.2003.10.005</a></li>
+<li>Haggett, P., &amp; Chorley, R. J. (1969). <em>Network Analysis in Geography</em>. London: Edward Arnold.</li>
+<li>Handy, S. L., &amp; Niemeier, D. A. (1997). Measuring accessibility: An exploration of issues and alternatives. <em>Environment and Planning A</em>, 29(7), 1175–1194. <a href="https://doi.org/10.1068/a291175">https://doi.org/10.1068/a291175</a></li>
+<li>Hansen, W. G. (1959). How accessibility shapes land use. <em>Journal of the American Institute of Planners</em>, 25(2), 73–76. <a href="https://doi.org/10.1080/01944365908978307">https://doi.org/10.1080/01944365908978307</a></li>
+<li>Sevtsuk, A. (2010). <em>Path and Place: A Study of Urban Geometry and Retail Activity in Cambridge and Somerville, MA</em> [Doctoral dissertation, Massachusetts Institute of Technology]. <a href="https://dspace.mit.edu/handle/1721.1/62034">https://dspace.mit.edu/handle/1721.1/62034</a></li>
+<li>Sevtsuk, A. (2014). Networks of the Built Environment. In D. Offenhuber &amp; C. Ratti (Eds.), <em>Decoding the City: Urbanism in the Age of Big Data</em> (pp. 144–159). Birkhäuser. <a href="https://doi.org/10.1515/9783038213925.144">https://doi.org/10.1515/9783038213925.144</a></li>
+<li>Sevtsuk, A., &amp; Kalvo, R. (2024). Modeling pedestrian activity in cities with urban network analysis. <em>Environment and Planning B: Urban Analytics and City Science</em>, 52(2), 377–395. <a href="https://doi.org/10.1177/23998083241261766">https://doi.org/10.1177/23998083241261766</a></li>
+</ul>
+<p><strong>Density: BCR, GFA and FAR</strong> (Calculate Parcel)</p>
+<ul>
+<li>Berghauser Pont, M., &amp; Haupt, P. (2023). <em>Spacematrix: Space, Density and Urban Form</em> (Revised ed.). TU Delft OPEN Publishing. <a href="https://doi.org/10.59490/mg.38">https://doi.org/10.59490/mg.38</a></li>
+</ul>
+<p><strong>Plot subdivision</strong> (Recursive Split)</p>
+<ul>
+<li>Vanegas, C. A., Kelly, T., Weber, B., Halatsch, J., Aliaga, D. G., &amp; Müller, P. (2012). Procedural generation of parcels in urban modeling. <em>Computer Graphics Forum</em>, 31(2pt3), 681–690. <a href="https://doi.org/10.1111/j.1467-8659.2012.03047.x">https://doi.org/10.1111/j.1467-8659.2012.03047.x</a></li>
+</ul>
+<p><strong>Street design</strong> (Road Section, Section to Plan)</p>
+<ul>
+<li>National Association of City Transportation Officials. (2013). <em>Urban Street Design Guide</em>. Island Press. <a href="https://doi.org/10.5822/978-1-61091-534-2">https://doi.org/10.5822/978-1-61091-534-2</a></li>
+</ul>
+<h2 id="data-in-the-tutorial-model">Data in the Tutorial Model</h2>
+<p>The model in <a href="../../Help/Tutorial_Files/">Tutorial Files</a> is drawn from New York City open data, downloaded in December 2026 and simplified.</p>
+<ul>
+<li>New York City Department of City Planning. <em>MapPLUTO</em> (tax lots, land use, floor area).</li>
+<li>New York City Office of Technology and Innovation. <em>Building Footprints</em>. NYC Open Data. <a href="https://data.cityofnewyork.us/d/5zhs-2jue">https://data.cityofnewyork.us/d/5zhs-2jue</a></li>
+<li>New York City Office of Technology and Innovation. <em>Centerline</em> (street centrelines and widths). NYC Open Data. <a href="https://data.cityofnewyork.us/d/inkn-q76z">https://data.cityofnewyork.us/d/inkn-q76z</a></li>
 </ul>
 
 

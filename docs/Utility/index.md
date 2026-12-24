@@ -1,4 +1,8 @@
-# Utility
+---
+title: Utility
+---
+
+# ![](../assets/Section/Utility.png){ .op-title-icon }Utility
 
 The Utility components connect Grasshopper with the Rhino model. They read Rhino objects by layer or colour, read and write the attribute text stored on them, and bake results back with their attributes.
 
