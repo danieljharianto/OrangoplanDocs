@@ -17,8 +17,8 @@ Orangoplan is a parametric urban analysis and design toolkit for Rhino–Grassho
 </div>
 
 <div class="op-video">
-  <video autoplay loop muted playsinline width="1820" height="1080" poster="assets/home/hero.jpg">
-    <source src="assets/home/hero.mp4?v=5" type="video/mp4">
+  <video autoplay loop muted playsinline width="1600" height="900" poster="assets/home/hero.jpg?v=6">
+    <source src="assets/home/hero.mp4?v=6" type="video/mp4">
   </video>
 </div>
 

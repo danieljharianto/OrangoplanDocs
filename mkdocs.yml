@@ -4,7 +4,7 @@ copyright: Copyright © 2026 Daniel Harianto
 
 
 extra_css:
-  - stylesheets/extra.css?v=8
+  - stylesheets/extra.css?v=9
 
 extra_javascript:
   - javascripts/lazy-video.js

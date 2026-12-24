@@ -576,3 +576,6 @@ video[src*="Sample.mp4"] {
 
 /* Header and menu keep the lowercase wordmark of the logo */
 .md-header__title .md-header__topic:first-child .md-ellipsis, .md-nav--primary > .md-nav__title { text-transform: lowercase; }
+
+/* The main video is 16:9 */
+.md-typeset .op-video video { aspect-ratio: 16 / 9; }
