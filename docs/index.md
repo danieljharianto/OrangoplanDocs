@@ -17,8 +17,8 @@ OrangoPlan is a parametric urban analysis and design toolkit for Rhino–Grassho
 </div>
 
 <div class="op-video">
-  <video autoplay loop muted playsinline>
-    <source src="assets/home/hero.mp4?v=4" type="video/mp4">
+  <video autoplay loop muted playsinline width="1820" height="1080" poster="assets/home/hero.jpg">
+    <source src="assets/home/hero.mp4?v=5" type="video/mp4">
   </video>
 </div>
 
@@ -27,7 +27,7 @@ OrangoPlan is a parametric urban analysis and design toolkit for Rhino–Grassho
 The clips below come from the tutorial model. Each one is a single Grasshopper definition running on the same Rhino file; all of them can be downloaded from [Tutorial Files](Help/Tutorial_Files.md).
 
 <div class="op-feature" markdown>
-<div class="op-feature-media"><video class="op-lazy" loop muted playsinline preload="none" poster="assets/home/road_plan.jpg"><source src="assets/home/road_plan.mp4?v=4" type="video/mp4"></video></div>
+<div class="op-feature-media"><video class="op-lazy" width="1820" height="1080" loop muted playsinline preload="none" poster="assets/home/road_plan.jpg"><source src="assets/home/road_plan.mp4?v=4" type="video/mp4"></video></div>
 <div class="op-feature-text" markdown>
 
 #### Roads from a table
@@ -38,7 +38,7 @@ The widths of every road type (lanes, curbs, sidewalks, island) are kept in a CS
 </div>
 
 <div class="op-feature op-feature--flip" markdown>
-<div class="op-feature-media"><video class="op-lazy" loop muted playsinline preload="none" poster="assets/home/plots.jpg"><source src="assets/home/plots.mp4?v=4" type="video/mp4"></video></div>
+<div class="op-feature-media"><video class="op-lazy" width="1820" height="1080" loop muted playsinline preload="none" poster="assets/home/plots.jpg"><source src="assets/home/plots.mp4?v=4" type="video/mp4"></video></div>
 <div class="op-feature-text" markdown>
 
 #### Plots and massing
@@ -49,7 +49,7 @@ Road outlines are offset from the centrelines, the site is cut into plots, and e
 </div>
 
 <div class="op-feature" markdown>
-<div class="op-feature-media"><video class="op-lazy" loop muted playsinline preload="none" poster="assets/home/network.jpg"><source src="assets/home/network.mp4?v=4" type="video/mp4"></video></div>
+<div class="op-feature-media"><video class="op-lazy" width="1820" height="1080" loop muted playsinline preload="none" poster="assets/home/network.jpg"><source src="assets/home/network.mp4?v=4" type="video/mp4"></video></div>
 <div class="op-feature-text" markdown>
 
 #### Network analysis

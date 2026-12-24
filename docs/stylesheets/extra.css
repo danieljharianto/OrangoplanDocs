@@ -568,3 +568,8 @@ video[src*="Sample.mp4"] {
 .md-typeset .op-intro .md-button--primary:hover, .md-typeset .op-intro .md-button--primary:focus-visible {
     background-color: #f35529 !important; border-color: #f35529 !important; color: #fff !important;
 }
+
+/* Videos keep their full size from the start, so the page does not jump while they load */
+.md-typeset .op-video video, .md-typeset .op-feature-media video, .md-typeset video.op-sample-video {
+    display: block; width: 100%; height: auto; aspect-ratio: 1820 / 1080; background: #ebe8e4;
+}

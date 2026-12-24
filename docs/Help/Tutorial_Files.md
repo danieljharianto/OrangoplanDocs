@@ -20,7 +20,7 @@ Each file comes with a short video recorded on the tutorial model.
 
 ### 01 · Urban Generator
 
-<video class="op-sample-video" controls muted loop playsinline preload="metadata">
+<video class="op-sample-video" width="1820" height="1080" controls muted loop playsinline preload="metadata">
   <source src="../../assets/samples/videos/sample_01.mp4?v=4" type="video/mp4">
 </video>
 
@@ -32,7 +32,7 @@ Roads from centrelines and a width table, plots cut from the site, buildings ext
 
 ### 02 · Plot Analysis
 
-<video class="op-sample-video" controls muted loop playsinline preload="metadata">
+<video class="op-sample-video" width="1820" height="1080" controls muted loop playsinline preload="metadata">
   <source src="../../assets/samples/videos/sample_02.mp4?v=4" type="video/mp4">
 </video>
 
@@ -44,7 +44,7 @@ GFA per building function, coloured by function, with a bar chart and a pie char
 
 ### 03 · Data Import Export
 
-<video class="op-sample-video" controls muted loop playsinline preload="metadata">
+<video class="op-sample-video" width="1820" height="1080" controls muted loop playsinline preload="metadata">
   <source src="../../assets/samples/videos/sample_03.mp4?v=4" type="video/mp4">
 </video>
 
@@ -56,7 +56,7 @@ Plot data read from a CSV table, columns added and removed, written to CSV and E
 
 ### 04 · Urban Analysis
 
-<video class="op-sample-video" controls muted loop playsinline preload="metadata">
+<video class="op-sample-video" width="1820" height="1080" controls muted loop playsinline preload="metadata">
   <source src="../../assets/samples/videos/sample_04.mp4?v=4" type="video/mp4">
 </video>
 
@@ -68,7 +68,7 @@ The model of 03, with street catchment, shortest path and the convex hull of the
 
 ### 05 · Data Handling
 
-<video class="op-sample-video" controls muted loop playsinline preload="metadata">
+<video class="op-sample-video" width="1820" height="1080" controls muted loop playsinline preload="metadata">
   <source src="../../assets/samples/videos/sample_05.mp4?v=4" type="video/mp4">
 </video>
 
@@ -80,7 +80,7 @@ Buildings filtered by their attributes, and values divided into classes.
 
 ### 06 · Road Section
 
-<video class="op-sample-video" controls muted loop playsinline preload="metadata">
+<video class="op-sample-video" width="1820" height="1080" controls muted loop playsinline preload="metadata">
   <source src="../../assets/samples/videos/sample_06.mp4?v=4" type="video/mp4">
 </video>
 
@@ -92,7 +92,7 @@ Road sections drawn and kept in a CSV table, then drawn in plan on the centrelin
 
 ### 07 · Accessibility Analysis
 
-<video class="op-sample-video" controls muted loop playsinline preload="metadata">
+<video class="op-sample-video" width="1820" height="1080" controls muted loop playsinline preload="metadata">
   <source src="../../assets/samples/videos/sample_07.mp4?v=4" type="video/mp4">
 </video>
 
@@ -104,7 +104,7 @@ How many shops and amenities can be reached within a walking distance along the 
 
 ### 08 · GIS Data Exchange
 
-<video class="op-sample-video" controls muted loop playsinline preload="metadata">
+<video class="op-sample-video" width="1820" height="1080" controls muted loop playsinline preload="metadata">
   <source src="../../assets/samples/videos/sample_08.mp4?v=4" type="video/mp4">
 </video>
 
