@@ -573,3 +573,6 @@ video[src*="Sample.mp4"] {
 .md-typeset .op-video video, .md-typeset .op-feature-media video, .md-typeset video.op-sample-video {
     display: block; width: 100%; height: auto; aspect-ratio: 1820 / 1080; background: #ebe8e4;
 }
+
+/* Header and menu keep the lowercase wordmark of the logo */
+.md-header__title .md-header__topic:first-child .md-ellipsis, .md-nav--primary > .md-nav__title { text-transform: lowercase; }

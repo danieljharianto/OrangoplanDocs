@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/assets/Logo_readme.png" alt="OrangoPlan" width="400">
+  <img src="docs/assets/Logo_readme.png" alt="Orangoplan" width="400">
 </p>
 
-# OrangoPlan
+# Orangoplan
 
 A free Grasshopper plugin for urban planning and design in Rhino. Current version: **1.2.0**.
 
@@ -11,7 +11,7 @@ Draw streets, plots and buildings in Rhino, and the floor area, BCR and FAR upda
 **[Documentation](https://danieljharianto.github.io/OrangoplanDocs/)** · **[Tutorial files](https://danieljharianto.github.io/OrangoplanDocs/Help/Tutorial_Files/)** · **[Food4Rhino](https://www.food4rhino.com/en/app/orangoplan)**
 
 <p align="center">
-  <img src="docs/assets/Sample.gif" alt="The eight OrangoPlan tutorial files in Rhino and Grasshopper" width="800">
+  <img src="docs/assets/Sample.gif" alt="The eight Orangoplan tutorial files in Rhino and Grasshopper" width="800">
 </p>
 
 ## Install
@@ -43,6 +43,6 @@ Eight Grasshopper definitions that share one Rhino 8 model of the blocks around 
 
 ## Feedback
 
-OrangoPlan is still in development. If something is missing or doesn't work, open an issue in this repository.
+Orangoplan is still in development. If something is missing or doesn't work, open an issue in this repository.
 
 Developed by Daniel Harianto.

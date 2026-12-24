@@ -1,6 +1,6 @@
 # References
 
-## Methods Used in OrangoPlan
+## Methods Used in Orangoplan
 
 These works describe the methods the components are built on.
 
@@ -19,7 +19,7 @@ These works describe the methods the components are built on.
 
 ## Further Reading
 
-Background on the topics OrangoPlan deals with. The components do not implement these works directly.
+Background on the topics Orangoplan deals with. The components do not implement these works directly.
 
 **Accessibility and street networks** (Reach Count, Reach Weight Sum, Service Catchment)
 

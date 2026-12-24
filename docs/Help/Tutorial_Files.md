@@ -1,6 +1,6 @@
 # Tutorial Files
 
-Eight Grasshopper definitions, all running on the same Rhino model. Each one shows a part of OrangoPlan with notes on the canvas, step by step.
+Eight Grasshopper definitions, all running on the same Rhino model. Each one shows a part of Orangoplan with notes on the canvas, step by step.
 
 The model covers the blocks around Madison Square Park in New York, drawn from the city's open data (tax lots, building footprints and street centrelines). Buildings are simple extrusions of their footprints, so floor areas are approximate.
 
@@ -12,7 +12,7 @@ The model covers the blocks around Madison Square Park in New York, drawn from t
 2. Open `Tutorial_File.3dm` in Rhino.
 3. Start Grasshopper and open one of the `.gh` files.
 
-The files need OrangoPlan to be installed (see [Installation](../Getting_Started/Installation.md)).
+The files need Orangoplan to be installed (see [Installation](../Getting_Started/Installation.md)).
 
 ## The Files
 

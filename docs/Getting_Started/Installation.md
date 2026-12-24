@@ -1,6 +1,6 @@
 # Installation
 
-OrangoPlan runs on Rhino 7 and Rhino 8 for Windows. The way to install it depends on your Rhino version.
+Orangoplan runs on Rhino 7 and Rhino 8 for Windows. The way to install it depends on your Rhino version.
 
 ## Rhino 8
 
@@ -12,9 +12,9 @@ OrangoPlan runs on Rhino 7 and Rhino 8 for Windows. The way to install it depend
 
 ## Rhino 7
 
-For Rhino 7, download OrangoPlan from Food4Rhino.
+For Rhino 7, download Orangoplan from Food4Rhino.
 
-1. Open the [OrangoPlan page on Food4Rhino](https://www.food4rhino.com/en/app/orangoplan) and download the zip for Rhino 7.
+1. Open the [Orangoplan page on Food4Rhino](https://www.food4rhino.com/en/app/orangoplan) and download the zip for Rhino 7.
 2. Right-click the zip, choose **Properties**, tick **Unblock** if it is shown, and click **OK**.
 3. In Grasshopper, open **File > Special Folders > Components Folder**.
 4. Unzip the file into that folder. Keep all files together; the `.gha` needs the `.dll` files next to it.

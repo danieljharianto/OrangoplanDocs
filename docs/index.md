@@ -8,9 +8,9 @@ hide:
 
 <div class="op-intro" markdown>
 
-![OrangoPlan](assets/001.png){ .op-intro-logo }
+![Orangoplan](assets/001.png){ .op-intro-logo }
 
-OrangoPlan is a parametric urban analysis and design toolkit for Rhino–Grasshopper that enables real-time evaluation of spatial, network, and urban performance within iterative design workflows.
+Orangoplan is a parametric urban analysis and design toolkit for Rhino–Grasshopper that enables real-time evaluation of spatial, network, and urban performance within iterative design workflows.
 
 [Install](Getting_Started/Installation.md){ .md-button .md-button--primary } [Tutorial Files](Help/Tutorial_Files.md){ .md-button } [Components](Analyse/index.md){ .md-button }
 

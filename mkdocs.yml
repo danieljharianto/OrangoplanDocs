@@ -1,10 +1,10 @@
-site_name: orangoplan 
+site_name: Orangoplan
 site_url: https://danieljharianto.github.io/OrangoplanDocs/
 copyright: Copyright © 2026 Daniel Harianto
 
 
 extra_css:
-  - stylesheets/extra.css?v=7
+  - stylesheets/extra.css?v=8
 
 extra_javascript:
   - javascripts/lazy-video.js
