@@ -46,7 +46,7 @@
       
     
     
-      <link rel="stylesheet" href="stylesheets/extra.css">
+      <link rel="stylesheet" href="stylesheets/extra.css?v=6">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -502,17 +502,6 @@
     <span class="md-ellipsis">
       
         Components
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#about" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        About
       
     </span>
   </a>
@@ -2811,17 +2800,6 @@
   
 </li>
       
-        <li class="md-nav__item">
-  <a href="#about" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        About
-      
-    </span>
-  </a>
-  
-</li>
-      
     </ul>
   
 </nav>
@@ -2849,7 +2827,7 @@
 </div>
 <div class="op-video">
   <video autoplay loop muted playsinline>
-    <source src="assets/home/hero.mp4" type="video/mp4">
+    <source src="assets/home/hero.mp4?v=4" type="video/mp4">
   </video>
 </div>
 
@@ -2857,63 +2835,39 @@
 <p>The clips below come from the tutorial model. Each one is a single Grasshopper definition running on the same Rhino file; all of them can be downloaded from <a href="Help/Tutorial_Files/">Tutorial Files</a>.</p>
 <div class="op-feature">
 <div class="op-feature-media">
-<video autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline"><source src="assets/home/road_plan.mp4" type="video/mp4"></video>
+<video autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline"><source src="assets/home/road_plan.mp4?v=4" type="video/mp4"></video>
 </div>
 <div class="op-feature-text">
 <h4 id="roads-from-a-table">Roads from a table</h4>
-<p>The widths of every road type (lanes, curbs, sidewalks, island) are kept in a CSV file. <a href="Design/Section_to_Plan/">Section to Plan</a> reads that table and draws the right-of-way, curb and lane lines on the centrelines. Changing a number in the table redraws the plan.</p>
+<p>The widths of every road type (lanes, curbs, sidewalks, island) are kept in a CSV file. <a href="Design/Section_to_Plan/">Section to Plan</a> reads that table and draws the right-of-way, curb and lane lines on the centrelines. In the clip, sidewalks and lanes are widened with sliders, and the sections and the plan are redrawn together.</p>
 </div>
 </div>
 <div class="op-feature op-feature--flip">
 <div class="op-feature-media">
-<video autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline"><source src="assets/home/plots.mp4" type="video/mp4"></video>
+<video autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline"><source src="assets/home/plots.mp4?v=4" type="video/mp4"></video>
 </div>
 <div class="op-feature-text">
 <h4 id="plots-and-massing">Plots and massing</h4>
-<p>Road outlines are offset from the centrelines, the site is cut into plots, and each footprint is raised by the floor count stored on it in Rhino. Towers sit on their podium. <a href="Design/Calculate_Parcel/">Calculate Parcel</a> then gives BCR, GFA and FAR for every plot.</p>
+<p>Road outlines are offset from the centrelines, the site is cut into plots, and each footprint is raised by the floor count stored on it in Rhino. In the clip, the floors of towers and landed buildings are changed with a slider each. <a href="Design/Calculate_Parcel/">Calculate Parcel</a> then gives BCR, GFA and FAR for every plot.</p>
 </div>
 </div>
 <div class="op-feature">
 <div class="op-feature-media">
-<video autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline"><source src="assets/home/network.mp4" type="video/mp4"></video>
+<video autoplay="autoplay" loop="loop" muted="muted" playsinline="playsinline"><source src="assets/home/network.mp4?v=4" type="video/mp4"></video>
 </div>
 <div class="op-feature-text">
 <h4 id="network-analysis">Network analysis</h4>
-<p>On the same model: the street length around each building with <a href="Analyse/Service_Catchment/">Service Catchment</a>, and the route between two points with <a href="Analyse/Shortest_Path/">Shortest Path</a>. <a href="Analyse/Reach_Count/">Reach Count</a> goes one step further and counts the shops or amenities each home can walk to.</p>
+<p><a href="Analyse/Reach_Count/">Reach Count</a> and <a href="Analyse/Reach_Weight_Sum/">Reach Weight Sum</a> measure how many shops and amenities, and how much floor area, can be reached on foot along the streets. In the clip, the walking distance changes and every plot is coloured by its result. <a href="Analyse/Service_Catchment/">Service Catchment</a> and <a href="Analyse/Shortest_Path/">Shortest Path</a> work on the same street lines.</p>
 </div>
 </div>
 <h2 id="components">Components</h2>
 <p>The components sit in four tabs in Grasshopper, and in the same four tabs here.</p>
-<table>
-<thead>
-<tr>
-<th>Tab</th>
-<th>Components</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="Analyse/">Analyse</a></td>
-<td>Centroid, Convex Hull, Shortest Path, Service Catchment, Reach Count, Reach Weight Sum</td>
-</tr>
-<tr>
-<td><a href="Design/">Design</a></td>
-<td>Road Offset, Road Chamfer, Road Fillet, Road Section, Section to Plan, Extract Parcel, Recursive Split, Extrude Building, Calculate Parcel, Foreground Bar, Viewport Pie</td>
-</tr>
-<tr>
-<td><a href="Utility/">Utility</a></td>
-<td>Reference by Layer, Reference by Color, Extract Object Attributes, Edit Object Attributes, Bake with Attributes, Match List Text, Match List Geometry</td>
-</tr>
-<tr>
-<td><a href="Table/">Table</a></td>
-<td>CSV Import/Export, XLS Import/Export, GeoJSON Import/Export, Table Preview, Column Add, Column Remove, Pivot by Header, Interval Classifier</td>
-</tr>
-</tbody>
-</table>
-<p>Each component page explains what the component is for, how it works, and its inputs and outputs. If you are new to Grasshopper, learn the basics of lists and data trees first; most questions about OrangoPlan come down to those.</p>
-<h2 id="about">About</h2>
-<p>The development of OrangoPlan is driven by a commitment to knowledge sharing and is released as a free plugin to encourage widespread adoption of sustainable, data-informed design practices.</p>
-<p>OrangoPlan is developed by Daniel Harianto and is still in active development, so components and this documentation may change between versions.</p>
+<div class="op-tabs">
+<a class="op-tab" href="Analyse/"><img src="assets/Section/Analyse.png" alt=""><strong>Analyse</strong><span>Centroid, Convex Hull, Shortest Path, Service Catchment, Reach Count, Reach Weight Sum</span></a>
+<a class="op-tab" href="Design/"><img src="assets/Section/Design.png" alt=""><strong>Design</strong><span>Road Offset, Road Chamfer, Road Fillet, Road Section, Section to Plan, Extract Parcel, Recursive Split, Extrude Building, Calculate Parcel, Foreground Bar, Viewport Pie</span></a>
+<a class="op-tab" href="Utility/"><img src="assets/Section/Utility.png" alt=""><strong>Utility</strong><span>Reference by Layer, Reference by Color, Extract Object Attributes, Edit Object Attributes, Bake with Attributes, Match List Text, Match List Geometry</span></a>
+<a class="op-tab" href="Table/"><img src="assets/Section/Table.png" alt=""><strong>Table</strong><span>CSV Import/Export, XLS Import/Export, GeoJSON Import/Export, Table Preview, Column Add, Column Remove, Pivot by Header, Interval Classifier</span></a>
+</div>
 
 
 
